@@ -1,0 +1,8 @@
+include README.md
+include license.txt
+recursive-include muqeet_theme/public *
+recursive-include muqeet_theme/templates *
+recursive-include muqeet_theme/config *
+recursive-include muqeet_theme *.py
+global-exclude __pycache__
+global-exclude *.py[cod]

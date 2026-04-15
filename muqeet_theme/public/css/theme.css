@@ -1,0 +1,184 @@
+:root {
+  --muqeet-primary: #7c3aed;
+  --muqeet-primary-strong: #5b21b6;
+  --muqeet-accent: #06b6d4;
+  --muqeet-bg: #f5f7fb;
+  --muqeet-surface: #ffffff;
+  --muqeet-surface-2: #eef2ff;
+  --muqeet-text: #0f172a;
+  --muqeet-text-soft: #475569;
+  --muqeet-border: rgba(124, 58, 237, 0.12);
+  --muqeet-shadow: 0 18px 50px rgba(15, 23, 42, 0.08);
+  --border-radius-md: 14px;
+  --border-radius-lg: 20px;
+}
+
+body,
+.layout-main-section,
+.page-container,
+.page-content {
+  background: var(--muqeet-bg);
+  color: var(--muqeet-text);
+}
+
+.navbar,
+.standard-sidebar,
+.layout-side-section,
+.widget,
+.form-dashboard,
+.page-card,
+.modal-content,
+.list-row-container,
+.kanban-board,
+.desk-sidebar,
+.comment-box,
+.form-section,
+.frappe-card,
+.card,
+.widget-group {
+  background: var(--muqeet-surface);
+  border: 1px solid var(--muqeet-border);
+  border-radius: var(--border-radius-md);
+  box-shadow: var(--muqeet-shadow);
+}
+
+.navbar {
+  background: linear-gradient(135deg, var(--muqeet-primary), var(--muqeet-accent));
+}
+
+.navbar .navbar-brand,
+.navbar .nav-link,
+.navbar .btn-reset,
+.navbar .dropdown-toggle {
+  color: #fff !important;
+}
+
+.btn-primary,
+.page-actions .btn-primary,
+.standard-actions .btn-primary {
+  background: linear-gradient(135deg, var(--muqeet-primary), var(--muqeet-accent));
+  border: none;
+  border-radius: 999px;
+  box-shadow: 0 10px 30px rgba(124, 58, 237, 0.22);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background: linear-gradient(135deg, var(--muqeet-primary-strong), var(--muqeet-primary));
+}
+
+.form-control,
+.control-input,
+.input-with-feedback,
+.like-disabled-input {
+  border-radius: 12px;
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  background: #fff;
+}
+
+.standard-sidebar .standard-sidebar-item.selected,
+.list-sidebar-button.active,
+.widget-group-head,
+.section-head {
+  background: var(--muqeet-surface-2);
+  color: var(--muqeet-primary-strong);
+  border-radius: 12px;
+}
+
+.page-title .title-text,
+.widget-title,
+.section-head,
+.comment-content,
+.form-section .section-head {
+  color: var(--muqeet-text);
+}
+
+.indicator-pill,
+.level-item,
+.badge {
+  border-radius: 999px;
+}
+
+#page-login,
+.for-login .page-card,
+.for-forgot .page-card,
+.for-signup .page-card {
+  background: transparent;
+  box-shadow: none;
+  border: 0;
+}
+
+body[data-route="login"],
+body.for-login,
+body.for-forgot,
+body.for-signup {
+  background:
+    radial-gradient(circle at top left, rgba(6, 182, 212, 0.24), transparent 30%),
+    radial-gradient(circle at bottom right, rgba(124, 58, 237, 0.28), transparent 34%),
+    linear-gradient(135deg, #0f172a, #1e1b4b 55%, #312e81);
+  min-height: 100vh;
+}
+
+.for-login .page-card,
+.for-forgot .page-card,
+.for-signup .page-card,
+#login .page-card {
+  background: rgba(255, 255, 255, 0.96);
+  border-radius: 24px;
+  padding: 28px;
+  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.25);
+}
+
+.muqeet-login-branding {
+  max-width: 420px;
+  margin: 0 auto 24px;
+  text-align: center;
+  color: #fff;
+}
+
+.muqeet-login-badge {
+  display: inline-block;
+  padding: 8px 14px;
+  margin-bottom: 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-size: 12px;
+}
+
+.website-nav,
+.navbar-home,
+footer,
+.hero,
+.section,
+.web-page-content,
+.blog-post,
+.product-list,
+.page_content {
+  border-radius: var(--border-radius-lg);
+}
+
+.navbar-home,
+.website-nav,
+footer {
+  background: linear-gradient(135deg, var(--muqeet-primary), var(--muqeet-accent));
+}
+
+.website-nav a,
+.navbar-home a,
+footer,
+footer a {
+  color: #fff !important;
+}
+
+.web-page-content,
+.section,
+.hero,
+.product-list,
+.blog-post {
+  background: var(--muqeet-surface);
+  border: 1px solid var(--muqeet-border);
+  box-shadow: var(--muqeet-shadow);
+}
